@@ -15,7 +15,7 @@
    任何基于本项目源码（无论是否经过修改、重构或片段引用）构建的软件产品或衍生作品，**必须在最终交付物的所有显著位置显著声明其使用了 Mowen559 的代码**；
    - 显式声明文案规范：
      ```text
-     Portions of this software are derived from SeaCloud / DeepCloud Client
+     Portions of this software are derived from SeaCloud
      Copyright (C) 2026 Mowen559 (https://github.com/Mowen559/seacloud)
      Licensed under the GNU General Public License v3.0 (GPL-3.0).
      ```

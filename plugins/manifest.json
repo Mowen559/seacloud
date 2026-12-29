@@ -1,0 +1,25 @@
+{
+    "schemaVersion":  1,
+    "repository":  "Mowen559/seacloud",
+    "updatedAt":  "2026-12-29",
+    "plugins":  [
+                    {
+                        "id":  "slotlab.wasm.devtools",
+                        "name":  "WASM 浏览器调试器 (DevTools)",
+                        "version":  "2.0.0",
+                        "file":  "plugins/slot-lab-wasm-devtools.zip",
+                        "size":  1071616,
+                        "sha256":  "f3cc16c6629e17887dff2ee63810080a870cd43de0caff7b6c530869e6f5525e",
+                        "entryHtml":  "index.html",
+                        "permissions":  [
+                                            "browser.debug",
+                                            "host.toast",
+                                            "storage.isolated"
+                                        ],
+                        "slots":  [
+                                      "browser.toolbar",
+                                      "sidebar.panel"
+                                  ]
+                    }
+                ]
+}
